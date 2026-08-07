@@ -1,0 +1,15 @@
+.gif-tela-cheia {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1; /* mantem o gif atras do conteudo */
+}
+h1{
+    color: rgb(22, 252, 1);
+    margin-top: 20px;
+    text-align: center;
+    left: 60%;
+}

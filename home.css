@@ -10,10 +10,12 @@
 h1{
     color: rgb(22, 252, 1);
     margin-top: 20px;
-    text-align: justify;
+    text-align: center;
     left: 60%;
+    opacity: 0.6;   
 }
 h2{
+    transform: translateY(50px);
     color: rgb(22, 252, 1);
     margin-bottom: 30px;
     line-height: 1.8;
@@ -38,18 +40,34 @@ p{
     text-align: justify;
     
 }
-
-body {
-    background-color: black;
-    color: whitesmoke;
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
+.botao-forum {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: transparent;
+    color: red;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.botao-personagens {
+    position: absolute;
+    top: 135px;
+    left: 150px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: transparent;
+    color: red;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
 .lainneon {
     position: absolute;
-    left: AUTO;
+    left: auto;
     width: 220vh;
     height: 45vh;
     align-items: right;
@@ -59,6 +77,7 @@ body {
 }
 
 .laincode {
+    margin-top: 200px;
     position: absolute;
     top: 0;
     left: 70%;
@@ -66,4 +85,32 @@ body {
     height: 90vh;
     object-fit: cover;
     z-index: -1; /* mantem o gif atras do conteudo */
+}
+
+ul.nav {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+ul.nav li {
+    position: relative;
+    top: -2900px;
+    margin: 0 20px;
+}       
+ul.nav li a {
+    text-decoration: none;
+    color: rgb(22, 252, 1);
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+ul.nav:hover li a {
+    opacity: .3;
+    color: red;
+}
+ul.nav li a:hover {
+    opacity: 1;
+    background-color: transparent;
 }
